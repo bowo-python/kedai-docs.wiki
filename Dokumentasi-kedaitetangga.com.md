@@ -1,5 +1,5 @@
 # Daftar Isi
-* [Mendaftar sebagai pemilik kedai](#mendaftar_sebagai_pemilik_kedai)
+* [[Mendaftar sebagai pemilik kedai|Mendaftar-sebagai-pemilik-kedai]]
 
 * [Mendaftar sebagai pembeli / customer](#mendaftar_sebagai_pembeli)
 
